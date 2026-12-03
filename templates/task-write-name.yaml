@@ -10,7 +10,7 @@ spec:
     type: string
   steps:
     - name: hello
-      image: registry.access.redhat.com/ubi9:latest
+      image: registry.access.redhat.com/ubi10:latest
       script: |
         #!/bin/bash
 

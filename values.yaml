@@ -6,7 +6,7 @@
 pipeline:
   enabled: true
   helloWorld:
-    appendix: st0rm
+    appendix: "st0rm"
 
 # Section Values for Deployment starts here
 deployment:
@@ -17,7 +17,7 @@ image:
   repository: registry.access.redhat.com
   pullPolicy: IfNotPresent
   # Overrides the image tag whose default is the chart appVersion.
-  path: rhscl/httpd-24-rhel7
+  path: ubi10/httpd-24
   tag: "latest"
 
 imagePullSecrets: []
